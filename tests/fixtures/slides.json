@@ -1,0 +1,15 @@
+{"project_id": "p001",
+ "theme": "health_edu",
+ "version": 1,
+ "slides": [{
+  "slide_id": "s03",
+  "chapter_id": "c02",
+  "title": "系統架構",
+  "bullets": ["重點一", "重點二"],
+  "layout": "image_text",
+  "elements": [{
+    "id": "s03_img1", "type": "image", "version": 1,
+    "prompt": "...", "style": "corpoart2",
+    "data": null, "path": null,
+    "status": "pending"}]
+ }]}

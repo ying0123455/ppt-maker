@@ -1,0 +1,9 @@
+{"source": "report.pdf",
+ "chapters": [
+  {"id": "c01", "title": "研究背景", "summary": "...",
+   "key_data": [{"term": "...", "value": "...", "page": 3}],
+   "images": ["input/img_001.png"],
+   "tables": [{"headers": [], "rows": []}]},
+  {"id": "c02", "title": "系統設計", "summary": "...",
+   "key_data": [], "images": [], "tables": []}
+ ]}
