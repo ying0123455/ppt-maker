@@ -1,9 +1,77 @@
-{"source": "report.pdf",
- "chapters": [
-  {"id": "c01", "title": "研究背景", "summary": "...",
-   "key_data": [{"term": "...", "value": "...", "page": 3}],
-   "images": ["input/img_001.png"],
-   "tables": [{"headers": [], "rows": []}]},
-  {"id": "c02", "title": "系統設計", "summary": "...",
-   "key_data": [], "images": [], "tables": []}
- ]}
+{
+  "schema_version": "1.0",
+  "source": "report.pdf",
+  "file_type": "pdf",
+  "chapters": [
+    {
+      "id": "c01",
+      "title": "研究背景",
+      "char_count": 3250,
+      "summary": "本章說明研究動機與現有工具限制。",
+      "key_data": [
+        {
+          "term": "測試基準",
+          "value": "10,000 字以上",
+          "page": 3,
+          "location": null
+        }
+      ],
+      "images": [
+        {
+          "path": "input/img_001.png",
+          "page": 4,
+          "location": null,
+          "caption": "現有工具流程比較圖"
+        }
+      ],
+      "tables": [
+        {
+          "page": 5,
+          "location": null,
+          "caption": "競品功能比較表",
+          "headers": ["工具", "支援影片", "本機執行"],
+          "rows": [
+            ["本專題", "是", "是"],
+            ["雲端工具", "付費版", "否"]
+          ]
+        }
+      ],
+      "charts": [
+        {
+          "page": 6,
+          "location": null,
+          "chart_type": "bar",
+          "title": "各章節字數分布",
+          "x_label": "章節",
+          "y_label": "字數",
+          "labels": ["c01", "c02"],
+          "series": [
+            {
+              "name": "中文字數",
+              "values": [3250, 4100]
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "c01_s01",
+          "heading": "研究動機",
+          "summary": "整理現有簡報製作流程耗時與長文本截斷問題。",
+          "char_count": 1200
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "系統設計",
+      "char_count": 4100,
+      "summary": "本章說明系統架構與模組整合方式。",
+      "key_data": [],
+      "images": [],
+      "tables": [],
+      "charts": [],
+      "sections": []
+    }
+  ]
+}
